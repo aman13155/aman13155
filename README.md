@@ -12,10 +12,27 @@
   <a href="https://huggingface.co/spaces/Aman1395/gene-perturbation-predictor">
     <img src="https://img.shields.io/badge/Hugging_Face-Gene_Predictor-D97706?style=for-the-badge&logo=huggingface&logoColor=white" alt="Gene Perturbation Predictor" />
   </a>
+  <a href="https://github.com/aman13155/Cardiac-Thoracic-FOCUS">
+    <img src="https://img.shields.io/badge/Research_Paper-Cardiac--Thoracic_FOCUS-F59E0B?style=for-the-badge&logo=github&logoColor=0F172A" alt="Research Paper Repository" />
+  </a>
+  <a href="https://orcid.org/0009-0006-9678-9449">
+    <img src="https://img.shields.io/badge/ORCID-0009--0006--9678--9449-A6CE39?style=for-the-badge&logo=orcid&logoColor=0F172A" alt="ORCID" />
+  </a>
+  <a href="https://www.linkedin.com/in/aman-aa311a215">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/aman13155?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-30_MIT_Licensed-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
+
+---
+
+### Research Paper Spotlight
+
+> **[Cardiac-Thoracic-FOCUS](https://github.com/aman13155/Cardiac-Thoracic-FOCUS)** ★ 2 · *Deep Learning-Based Fetal Cardiac and Thoracic Segmentation and CTR Estimation*
+>
+> Comparative deep-learning experiments for fetal cardiac & thoracic segmentation and cardiothoracic ratio (CTR) estimation on the **FOCUS** dataset (`200` train / `50` val / `50` test, `512 × 352` grayscale, dual sigmoid masks, `60` epochs). Benchmarks **5 architectures**: **U-Net**, **Attention U-Net**, **Wide U-Net**, **Wide Attention U-Net**, and **FCN (ResNet-50)**.
 
 ---
 
@@ -40,7 +57,7 @@ Recent graduate from **India** with strong research, engineering, and problem-so
 | **[ai-rag-chatbot](https://github.com/aman13155/ai-rag-chatbot)** *(CS Atlas India)* | Multi-PDF RAG hub for CS & UGC NET CS Paper II with OCR, synthesis, quizzes & flashcards | `FastAPI` `Pinecone` `Groq` `React` `Three.js` | [Live](https://ai-rag-chatbot-ten.vercel.app) |
 | **[Single-Cell-Gene-Expression-Prediction](https://github.com/aman13155/Single-Cell-Gene-Expression-Prediction)** | Single-cell gene perturbation response prediction | `Python` `Deep Learning` `Jupyter` `HF Spaces` | [Space](https://huggingface.co/spaces/Aman1395/gene-perturbation-predictor) |
 | **[BioSeq-Lab-v2](https://github.com/aman13155/BioSeq-Lab-v2)** | Biological sequence analysis & lab workspace | `Python` `Bioinformatics` `Render` | [Live](https://t2-s0kd.onrender.com/) |
-| **[Cardiac-Thoracic-FOCUS](https://github.com/aman13155/Cardiac-Thoracic-FOCUS)** | Cardiac-thoracic medical imaging deep learning (★ 2) | `Python` `Jupyter` `Computer Vision` | [Repo](https://github.com/aman13155/Cardiac-Thoracic-FOCUS) |
+| **[Cardiac-Thoracic-FOCUS](https://github.com/aman13155/Cardiac-Thoracic-FOCUS)** *(Research Paper)* | Deep learning fetal cardiac & thoracic segmentation and CTR estimation (5 architectures, 3 seeds, ★ 2) | `Python` `Jupyter` `Dice+BCE` `Medical AI` | [Paper Repo](https://github.com/aman13155/Cardiac-Thoracic-FOCUS) |
 | **[ToxiScan-AI-Comment-Shield](https://github.com/aman13155/ToxiScan-AI-Comment-Shield)** | AI-powered toxic comment detection & moderation | `Python` `NLP` `Jupyter` `Render` | [Live](https://toxiscan-ai-comment-shield.onrender.com) |
 | **[tooth-segmentation](https://github.com/aman13155/tooth-segmentation)** | Dental medical image segmentation pipeline | `Deep Learning` `Web UI` `Render` | [Live](https://tooth-segmentation.onrender.com/) |
 | **[karnataka-travel-3d](https://github.com/aman13155/karnataka-travel-3d)** | Interactive 3D Karnataka travel experience | `JavaScript` `Three.js` `Render` | [Live](https://karnataka-travel-3d-1.onrender.com) |
