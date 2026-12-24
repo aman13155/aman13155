@@ -1,0 +1,28 @@
+<svg width="1200" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Focus Areas: LLMs and RAG, Computational Biology and Medical AI, Full-Stack and 3D Web">
+  <!-- Card 1 -->
+  <rect x="0.75" y="0.75" width="383" height="208.5" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="28" y="28" width="128" height="24" rx="12" fill="#2563eb" fill-opacity="0.2" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="44" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#7dd3fc">PILLAR 01</text>
+  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">LLMs, RAG &amp; Applied AI</text>
+  <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">Multi-PDF retrieval, QLoRA fine-tuning,</text>
+  <text x="28" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">AI agents, OCR pipelines &amp; moderation.</text>
+  <text x="28" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38bdf8">CS Atlas · QLoRA · ToxiScan · CRNN</text>
+
+  <!-- Card 2 -->
+  <rect x="408.5" y="0.75" width="383" height="208.5" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="436" y="28" width="128" height="24" rx="12" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="452" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#fcd34d">PILLAR 02</text>
+  <text x="436" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Bio-AI &amp; Medical Imaging</text>
+  <text x="436" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">Single-cell gene expression prediction,</text>
+  <text x="436" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">sequence labs &amp; clinical segmentation.</text>
+  <text x="436" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#fbbf24">Cardiac FOCUS · BioSeq v2 · Gene AI</text>
+
+  <!-- Card 3 -->
+  <rect x="816.25" y="0.75" width="383" height="208.5" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="844" y="28" width="128" height="24" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.42" stroke-width="1"/>
+  <text x="860" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#6ee7b7">PILLAR 03</text>
+  <text x="844" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Full-Stack, 3D Web &amp; Data</text>
+  <text x="844" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">Interactive React &amp; Three.js interfaces,</text>
+  <text x="844" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">FastAPI services, analytics &amp; WSN sims.</text>
+  <text x="844" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#6ee7b7">Portfolio · Karnataka 3D · WSN</text>
+</svg>
