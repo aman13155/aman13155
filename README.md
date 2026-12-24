@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Hugging_Face-Gene_Predictor-D97706?style=for-the-badge&logo=huggingface&logoColor=white" alt="Gene Perturbation Predictor" />
   </a>
   <a href="https://github.com/aman13155?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-29_MIT_Licensed-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-30_MIT_Licensed-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
